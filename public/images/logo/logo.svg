@@ -1,0 +1,15 @@
+<svg width="240" height="54" viewBox="0 0 240 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Arab Academy Calligraphic 'ع' -->
+  <g transform="translate(0, 2)">
+    <path d="M26.5 6C20.5 6 16.5 10 16.5 15C16.5 19 19.5 22.2 23.5 23.2C16 24.8 10.5 29.5 9.5 36.5C8.8 41 12 43 17 43C25.5 43 34 37 37.8 28.5C38.5 26.8 37.8 25.5 36 25.5C32.2 25.5 27.5 29 23 32C20.5 33.7 18.5 34 17.8 32C17 29.2 20.8 26 26 24.8C31 23.8 34.8 20.2 34.8 15.2C34.8 10.2 31 6 26.5 6ZM26.5 12C28.2 12 29.8 13.2 29.8 15.2C29.8 17.2 28.2 18.5 26.5 18.5C24.8 18.5 23.2 17.2 23.2 15.2C23.2 13.2 24.8 12 26.5 12Z" fill="#9C2444"/>
+    <!-- Swoosh tail underlining the text -->
+    <path d="M18 42.5C40 42.5 75 42 120 42" stroke="#9C2444" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wordmark: ArabAcademy -->
+  <text x="46" y="27" font-family="'Outfit', 'Inter', 'Segoe UI', sans-serif" font-weight="800" font-size="24" fill="#9C2444" letter-spacing="-0.5">Arab</text>
+  <text x="104" y="27" font-family="'Outfit', 'Inter', 'Segoe UI', sans-serif" font-weight="700" font-size="24" fill="#1E293B" letter-spacing="-0.5">Academy</text>
+
+  <!-- Slogan: The trusted way to learn Arabic -->
+  <text x="46" y="40" font-family="'Outfit', 'Inter', 'Segoe UI', sans-serif" font-weight="400" font-size="10.5" fill="#64748B" letter-spacing="0.2">The trusted way to learn Arabic</text>
+</svg>

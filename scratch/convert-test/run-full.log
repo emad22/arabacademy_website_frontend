@@ -1,0 +1,168 @@
+state: READY
+add divider: "clicked"
+add custom html: "clicked"
+after add: {"convertBtn":true,"textareas":2,"shells":2}
+fill desk: {"ok":true}
+desk readback: [{"label":"Desktop HTML","len":10182},{"label":"Desktop CSS","len":10664}]
+fill global: filled
+mob tab: clicked
+fill mobile: {"ok":true}
+convert click: clicked
+post-convert: {"status":[],"roots":[":",":⠿Section (hero)⊞ Split⧉✕ONLINE",":OnlineALPTIn CairoONLINE COURS"]}
+measure desktop: {
+ "rootCount": 3,
+ "sections": [
+  {
+   "hero": false,
+   "display": "block",
+   "name": ""
+  },
+  {
+   "hero": true,
+   "display": "flex",
+   "name": "ONLINE COURSES · L"
+  },
+  {
+   "hero": true,
+   "display": "none",
+   "name": "OnlineALPTIn Cairo"
+  }
+ ],
+ "canvas": {
+  "w": 732,
+  "h": 695
+ },
+ "copy": {
+  "w": 329,
+  "h": 240
+ },
+ "row": {
+  "w": 667,
+  "h": 305
+ },
+ "headline": {
+  "font": "64px",
+  "weight": "800",
+  "family": "\"Plus Jakarta Sans\", Arial, sans-s",
+  "tracking": "-1.28px",
+  "color": "rgb(248, 249, 251)",
+  "boxW": 329,
+  "boxH": 41,
+  "lineH": "80px"
+ },
+ "visualBlock": {
+  "w": 305,
+  "h": 305
+ },
+ "tabs": {
+  "w": 667,
+  "h": 52
+ },
+ "iframes": 1
+}
+device buttons: [{"title":"Desktop","aria":null,"cls":""},{"title":"Tablet","aria":null,"cls":""},{"title":"Mobile","aria":null,"cls":""}]
+switch tablet: clicked
+measure tablet: {
+ "rootCount": 3,
+ "sections": [
+  {
+   "hero": false,
+   "display": "block",
+   "name": ""
+  },
+  {
+   "hero": true,
+   "display": "none",
+   "name": "ONLINE COURSES · L"
+  },
+  {
+   "hero": true,
+   "display": "flex",
+   "name": "OnlineALPTIn Cairo"
+  }
+ ],
+ "canvas": {
+  "w": 717,
+  "h": 1369
+ },
+ "copy": {
+  "w": 685,
+  "h": 434
+ },
+ "row": {
+  "w": 685,
+  "h": 834
+ },
+ "headline": {
+  "font": "40px",
+  "weight": "800",
+  "family": "\"Plus Jakarta Sans\", Arial, sans-s",
+  "tracking": "-0.8px",
+  "color": "rgb(248, 249, 251)",
+  "boxW": 685,
+  "boxH": 52,
+  "lineH": "52px"
+ },
+ "visualBlock": {
+  "w": 685,
+  "h": 380
+ },
+ "tabs": {
+  "w": 685,
+  "h": 50
+ },
+ "iframes": 1
+}
+switch mobile: clicked
+measure mobile: {
+ "rootCount": 3,
+ "sections": [
+  {
+   "hero": false,
+   "display": "block",
+   "name": ""
+  },
+  {
+   "hero": true,
+   "display": "none",
+   "name": "ONLINE COURSES · L"
+  },
+  {
+   "hero": true,
+   "display": "flex",
+   "name": "OnlineALPTIn Cairo"
+  }
+ ],
+ "canvas": {
+  "w": 390,
+  "h": 1395
+ },
+ "copy": {
+  "w": 358,
+  "h": 460
+ },
+ "row": {
+  "w": 358,
+  "h": 860
+ },
+ "headline": {
+  "font": "40px",
+  "weight": "800",
+  "family": "\"Plus Jakarta Sans\", Arial, sans-s",
+  "tracking": "-0.8px",
+  "color": "rgb(248, 249, 251)",
+  "boxW": 358,
+  "boxH": 52,
+  "lineH": "52px"
+ },
+ "visualBlock": {
+  "w": 358,
+  "h": 380
+ },
+ "tabs": {
+  "w": 358,
+  "h": 50
+ },
+ "iframes": 1
+}
+events: none

@@ -1,0 +1,2344 @@
+[
+ {
+  "d": 0,
+  "type": "section",
+  "name": "Section (hero)",
+  "cls": "hero",
+  "hidden": {
+   "tablet": true,
+   "mobile": true
+  },
+  "props": {
+   "layout": "1",
+   "columns": 1
+  },
+  "style": {
+   "color": "#c9ced5",
+   "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+   "fontSize": "12px",
+   "textAlign": "left",
+   "width": "100%",
+   "position": "relative",
+   "backgroundColor": "#11161d",
+   "overflow": "hidden",
+   "display": "flex",
+   "flexDirection": "column",
+   "alignItems": "center",
+   "padding": "168px 0px 56px",
+   "boxSizing": "border-box",
+   "isolation": "isolate",
+   "gap": "72px"
+  },
+  "kids": [
+   {
+    "d": 1,
+    "type": "column",
+    "name": "Column (hero)",
+    "cls": "",
+    "props": {
+     "padding": "0px",
+     "span": 12
+    },
+    "style": {},
+    "kids": [
+     {
+      "d": 2,
+      "type": "column",
+      "name": "Group (hero-showcase)",
+      "cls": "hero-showcase",
+      "props": {
+       "padding": "0px"
+      },
+      "style": {
+       "color": "#c9ced5",
+       "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+       "fontSize": "12px",
+       "textAlign": "left",
+       "width": "100%",
+       "display": "flex",
+       "flexDirection": "column",
+       "alignItems": "flex-start",
+       "gap": "56px",
+       "maxWidth": "1312px",
+       "marginLeft": "auto",
+       "marginRight": "auto"
+      },
+      "kids": [
+       {
+        "d": 3,
+        "type": "column",
+        "name": "Row (hero-row)",
+        "cls": "hero-row",
+        "props": {
+         "padding": "0px"
+        },
+        "style": {
+         "color": "#c9ced5",
+         "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+         "fontSize": "12px",
+         "textAlign": "left",
+         "display": "flex",
+         "alignItems": "center",
+         "gap": "64px"
+        },
+        "kids": [
+         {
+          "d": 4,
+          "type": "column",
+          "name": "Group (copy)",
+          "cls": "copy",
+          "props": {
+           "padding": "0px"
+          },
+          "style": {
+           "color": "#c9ced5",
+           "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+           "fontSize": "12px",
+           "textAlign": "left",
+           "display": "flex",
+           "flexDirection": "column",
+           "alignItems": "flex-start",
+           "gap": "28px"
+          },
+          "kids": [
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (eyebrow)",
+            "cls": "eyebrow",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#c9ced5",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "12px",
+             "textAlign": "left",
+             "borderRadius": "999px",
+             "backgroundColor": "#1d242e",
+             "border": "1px solid #262e3a",
+             "overflow": "hidden",
+             "display": "flex",
+             "alignItems": "center",
+             "padding": "8px 14px",
+             "gap": "8px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "spacer",
+              "name": "Shape (ellipse)",
+              "cls": "ellipse",
+              "props": {},
+              "style": {
+               "color": "#c9ced5",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "12px",
+               "textAlign": "left",
+               "height": "8px",
+               "width": "8px",
+               "borderRadius": "50%",
+               "backgroundColor": "#6eba83"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (online-courses)",
+              "cls": "online-courses",
+              "props": {
+               "html": 28
+              },
+              "style": {
+               "color": "#c9ced5",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "12px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "16px"
+              },
+              "kids": []
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Group (headline)",
+            "cls": "headline",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#f8f9fb",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "64px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "flexDirection": "column",
+             "alignItems": "flex-start"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (headline2)",
+              "cls": "headline2",
+              "props": {
+               "html": 19
+              },
+              "style": {
+               "color": "#f8f9fb",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "64px",
+               "textAlign": "left",
+               "fontWeight": "800",
+               "lineHeight": "80px",
+               "letterSpacing": "-0.02em"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "column",
+              "name": "Group (word-rotator)",
+              "cls": "word-rotator",
+              "props": {
+               "padding": "0px 0px"
+              },
+              "style": {
+               "color": "#d9a7b2",
+               "fontFamily": "Playfair Display, Arial, sans-serif",
+               "fontSize": "64px",
+               "textAlign": "left",
+               "width": "640px",
+               "height": "80px",
+               "overflow": "hidden"
+              },
+              "kids": [
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Rich Text (words)",
+                "cls": "words",
+                "props": {
+                 "html": 439
+                },
+                "style": {
+                 "color": "#d9a7b2",
+                 "fontFamily": "Playfair Display, Arial, sans-serif",
+                 "fontSize": "64px",
+                 "textAlign": "left",
+                 "overflow": "hidden",
+                 "display": "flex",
+                 "flexDirection": "column",
+                 "alignItems": "flex-start"
+                },
+                "kids": []
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (subhead)",
+            "cls": "subhead",
+            "props": {
+             "html": 202
+            },
+            "style": {
+             "color": "#c9ced5",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "lineHeight": "28px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (ctas)",
+            "cls": "ctas",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#fff",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "16px",
+             "textAlign": "left",
+             "display": "flex",
+             "alignItems": "flex-start",
+             "gap": "12px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "button",
+              "name": "Button (Book a free lesson)",
+              "cls": "button-with-tooltip",
+              "props": {},
+              "style": {
+               "boxShadow": "0px 6px 18px -6px rgba(18, 23, 28, 0.16)",
+               "borderRadius": "999px",
+               "backgroundColor": "#bf6a7d",
+               "display": "flex",
+               "alignItems": "center",
+               "justifyContent": "center"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "button",
+              "name": "Button (Explore courses)",
+              "cls": "button2",
+              "props": {},
+              "style": {
+               "color": "#d9a7b2",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "borderRadius": "999px",
+               "border": "1.5px solid #cd8a99",
+               "display": "flex",
+               "alignItems": "center",
+               "justifyContent": "center"
+              },
+              "kids": []
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (social-proof)",
+            "cls": "social-proof",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#f8f9fb",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "20px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "alignItems": "center",
+             "padding": "12px 0px 0px",
+             "gap": "14px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "column",
+              "name": "Row (avatars)",
+              "cls": "avatars",
+              "props": {
+               "padding": "0px"
+              },
+              "style": {
+               "color": "#f8f9fb",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "overflow": "hidden",
+               "display": "flex",
+               "alignItems": "flex-start"
+              },
+              "kids": [
+               {
+                "d": 7,
+                "type": "image",
+                "name": "Image (frame-icon)",
+                "cls": "frame-icon",
+                "props": {
+                 "src": "http://127.0.0.1:8000/storage/builder/frame-3_GnnqT2Pm.png",
+                 "alt": ""
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "20px",
+                 "textAlign": "left",
+                 "height": "44px",
+                 "width": "44px",
+                 "borderRadius": "24px",
+                 "objectFit": "cover",
+                 "overflow": "hidden"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "image",
+                "name": "Image (frame-icon2)",
+                "cls": "frame-icon2",
+                "props": {
+                 "src": "http://127.0.0.1:8000/storage/builder/frame-1_glrsgiFE.png",
+                 "alt": ""
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "20px",
+                 "textAlign": "left",
+                 "height": "44px",
+                 "width": "44px",
+                 "borderRadius": "24px",
+                 "objectFit": "cover",
+                 "marginLeft": "-12px",
+                 "overflow": "hidden"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "image",
+                "name": "Image (frame-icon2)",
+                "cls": "frame-icon2",
+                "props": {
+                 "src": "http://127.0.0.1:8000/storage/builder/frame-2_gGB5wygT.png",
+                 "alt": ""
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "20px",
+                 "textAlign": "left",
+                 "height": "44px",
+                 "width": "44px",
+                 "borderRadius": "24px",
+                 "objectFit": "cover",
+                 "marginLeft": "-12px",
+                 "overflow": "hidden"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "image",
+                "name": "Image (frame-icon2)",
+                "cls": "frame-icon2",
+                "props": {
+                 "src": "http://127.0.0.1:8000/storage/builder/frame_T2VeYgvi.png",
+                 "alt": ""
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "20px",
+                 "textAlign": "left",
+                 "height": "44px",
+                 "width": "44px",
+                 "borderRadius": "24px",
+                 "objectFit": "cover",
+                 "marginLeft": "-12px",
+                 "overflow": "hidden"
+                },
+                "kids": []
+               }
+              ]
+             },
+             {
+              "d": 6,
+              "type": "column",
+              "name": "Group (text)",
+              "cls": "text",
+              "props": {
+               "padding": "0px"
+              },
+              "style": {
+               "color": "#f8f9fb",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "overflow": "hidden",
+               "display": "flex",
+               "flexDirection": "column",
+               "alignItems": "flex-start"
+              },
+              "kids": [
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (institutions)",
+                "cls": "institutions",
+                "props": {
+                 "html": 17
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "20px",
+                 "textAlign": "left",
+                 "fontWeight": "600",
+                 "lineHeight": "28px"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (trust-arab-academy)",
+                "cls": "trust-arab-academy",
+                "props": {
+                 "html": 28
+                },
+                "style": {
+                 "color": "#c9ced5",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "14px",
+                 "textAlign": "left",
+                 "lineHeight": "20px"
+                },
+                "kids": []
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "d": 4,
+          "type": "custom-html",
+          "name": "Visual Block (visual)",
+          "cls": "",
+          "props": {
+           "html": 3940,
+           "tag": "div",
+           "width": "600px",
+           "mobileHtml": 3141
+          },
+          "style": {},
+          "kids": []
+         }
+        ]
+       },
+       {
+        "d": 3,
+        "type": "column",
+        "name": "Row (tabs)",
+        "cls": "tabs",
+        "props": {
+         "padding": "0px"
+        },
+        "style": {
+         "color": "#c9ced5",
+         "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+         "fontSize": "16px",
+         "textAlign": "left",
+         "overflow": "hidden",
+         "display": "flex",
+         "alignItems": "flex-start",
+         "gap": "16px"
+        },
+        "kids": [
+         {
+          "d": 4,
+          "type": "column",
+          "name": "Group (tab-online)",
+          "cls": "tab-online",
+          "props": {
+           "padding": "18px 20px"
+          },
+          "style": {
+           "color": "#f8f9fb",
+           "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+           "fontSize": "16px",
+           "textAlign": "left",
+           "borderRadius": "16px",
+           "backgroundColor": "#1d242e",
+           "border": "1px solid #363c46",
+           "overflow": "hidden",
+           "display": "flex",
+           "flexDirection": "column",
+           "alignItems": "flex-start",
+           "padding": "18px 20px",
+           "gap": "14px"
+          },
+          "kids": [
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (row)",
+            "cls": "row",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#f8f9fb",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "16px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "alignItems": "center",
+             "gap": "12px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "image",
+              "name": "Image (icon)",
+              "cls": "icon",
+              "props": {
+               "src": "http://127.0.0.1:8000/storage/builder/icon-at-2x-2_ar9O42Bn.png",
+               "alt": ""
+              },
+              "style": {
+               "color": "#f8f9fb",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "height": "22px",
+               "width": "22px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "column",
+              "name": "Group (t)",
+              "cls": "t",
+              "props": {
+               "padding": "0px"
+              },
+              "style": {
+               "color": "#f8f9fb",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "overflow": "hidden",
+               "display": "flex",
+               "flexDirection": "column",
+               "alignItems": "flex-start",
+               "gap": "2px"
+              },
+              "kids": [
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (label)",
+                "cls": "label",
+                "props": {
+                 "html": 14
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "16px",
+                 "textAlign": "left",
+                 "fontWeight": "600",
+                 "lineHeight": "24px"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (msa-egyptian)",
+                "cls": "msa-egyptian",
+                "props": {
+                 "html": 29
+                },
+                "style": {
+                 "color": "#9ea4ad",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "14px",
+                 "textAlign": "left",
+                 "lineHeight": "20px"
+                },
+                "kids": []
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Group (progress)",
+            "cls": "progress",
+            "props": {
+             "padding": "0px 0px"
+            },
+            "style": {
+             "color": "#f8f9fb",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "16px",
+             "textAlign": "left",
+             "height": "4px",
+             "borderRadius": "2px",
+             "backgroundColor": "#363c46",
+             "overflow": "hidden"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "spacer",
+              "name": "Shape (fill)",
+              "cls": "fill",
+              "props": {},
+              "style": {
+               "color": "#f8f9fb",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "width": "calc(100% + 0.3px)",
+               "borderRadius": "2px",
+               "backgroundColor": "#bf6a7d",
+               "height": "4px"
+              },
+              "kids": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "d": 4,
+          "type": "column",
+          "name": "Group (tab-alpt)",
+          "cls": "tab-alpt",
+          "props": {
+           "padding": "18px 20px"
+          },
+          "style": {
+           "color": "#c9ced5",
+           "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+           "fontSize": "16px",
+           "textAlign": "left",
+           "borderRadius": "16px",
+           "border": "1px solid #262e3a",
+           "overflow": "hidden",
+           "display": "flex",
+           "flexDirection": "column",
+           "alignItems": "flex-start",
+           "padding": "18px 20px",
+           "gap": "14px"
+          },
+          "kids": [
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (row)",
+            "cls": "row",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#c9ced5",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "16px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "alignItems": "center",
+             "gap": "12px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "image",
+              "name": "Image (icon)",
+              "cls": "icon",
+              "props": {
+               "src": "http://127.0.0.1:8000/storage/builder/icon-at-2x-1_P4Lun8bv.png",
+               "alt": ""
+              },
+              "style": {
+               "color": "#c9ced5",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "height": "22px",
+               "width": "22px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "column",
+              "name": "Group (t)",
+              "cls": "t",
+              "props": {
+               "padding": "0px"
+              },
+              "style": {
+               "color": "#c9ced5",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "overflow": "hidden",
+               "display": "flex",
+               "flexDirection": "column",
+               "alignItems": "flex-start",
+               "gap": "2px"
+              },
+              "kids": [
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (label)",
+                "cls": "label",
+                "props": {
+                 "html": 9
+                },
+                "style": {
+                 "color": "#c9ced5",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "16px",
+                 "textAlign": "left",
+                 "fontWeight": "600",
+                 "lineHeight": "24px"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (msa-egyptian)",
+                "cls": "msa-egyptian",
+                "props": {
+                 "html": 25
+                },
+                "style": {
+                 "color": "#9ea4ad",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "14px",
+                 "textAlign": "left",
+                 "lineHeight": "20px"
+                },
+                "kids": []
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "spacer",
+            "name": "Shape (progress)",
+            "cls": "progress",
+            "props": {},
+            "style": {
+             "color": "#c9ced5",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "16px",
+             "textAlign": "left",
+             "height": "4px",
+             "borderRadius": "2px",
+             "backgroundColor": "#363c46",
+             "overflow": "hidden"
+            },
+            "kids": []
+           }
+          ]
+         },
+         {
+          "d": 4,
+          "type": "column",
+          "name": "Group (tab-alpt)",
+          "cls": "tab-alpt",
+          "props": {
+           "padding": "18px 20px"
+          },
+          "style": {
+           "color": "#c9ced5",
+           "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+           "fontSize": "16px",
+           "textAlign": "left",
+           "borderRadius": "16px",
+           "border": "1px solid #262e3a",
+           "overflow": "hidden",
+           "display": "flex",
+           "flexDirection": "column",
+           "alignItems": "flex-start",
+           "padding": "18px 20px",
+           "gap": "14px"
+          },
+          "kids": [
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (row)",
+            "cls": "row",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#c9ced5",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "16px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "alignItems": "center",
+             "gap": "12px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "image",
+              "name": "Image (icon)",
+              "cls": "icon",
+              "props": {
+               "src": "http://127.0.0.1:8000/storage/builder/icon-at-2x_KCu7pXex.png",
+               "alt": ""
+              },
+              "style": {
+               "color": "#c9ced5",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "height": "22px",
+               "width": "22px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "column",
+              "name": "Group (t)",
+              "cls": "t",
+              "props": {
+               "padding": "0px"
+              },
+              "style": {
+               "color": "#c9ced5",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "overflow": "hidden",
+               "display": "flex",
+               "flexDirection": "column",
+               "alignItems": "flex-start",
+               "gap": "2px"
+              },
+              "kids": [
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (label)",
+                "cls": "label",
+                "props": {
+                 "html": 15
+                },
+                "style": {
+                 "color": "#c9ced5",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "16px",
+                 "textAlign": "left",
+                 "fontWeight": "600",
+                 "lineHeight": "24px"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (msa-egyptian)",
+                "cls": "msa-egyptian",
+                "props": {
+                 "html": 24
+                },
+                "style": {
+                 "color": "#9ea4ad",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "14px",
+                 "textAlign": "left",
+                 "lineHeight": "20px"
+                },
+                "kids": []
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "spacer",
+            "name": "Shape (progress)",
+            "cls": "progress",
+            "props": {},
+            "style": {
+             "color": "#c9ced5",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "16px",
+             "textAlign": "left",
+             "height": "4px",
+             "borderRadius": "2px",
+             "backgroundColor": "#363c46",
+             "overflow": "hidden"
+            },
+            "kids": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "d": 2,
+      "type": "column",
+      "name": "Group (partner-strip)",
+      "cls": "partner-strip",
+      "props": {
+       "padding": "32px 0px 0px"
+      },
+      "style": {
+       "color": "#9ea4ad",
+       "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+       "fontSize": "14px",
+       "textAlign": "left",
+       "width": "100%",
+       "borderTop": "1px solid #262e3a",
+       "boxSizing": "border-box",
+       "overflow": "hidden",
+       "display": "flex",
+       "flexDirection": "column",
+       "alignItems": "center",
+       "padding": "32px 0px 0px",
+       "gap": "20px",
+       "maxWidth": "1312px",
+       "marginLeft": "auto",
+       "marginRight": "auto"
+      },
+      "kids": [
+       {
+        "d": 3,
+        "type": "text",
+        "name": "Text (trusted-by-100)",
+        "cls": "trusted-by-100",
+        "props": {
+         "html": 54
+        },
+        "style": {
+         "color": "#9ea4ad",
+         "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+         "fontSize": "14px",
+         "textAlign": "left",
+         "fontWeight": "600",
+         "lineHeight": "20px"
+        },
+        "kids": []
+       },
+       {
+        "d": 3,
+        "type": "column",
+        "name": "Group (marquee-partner-logos)",
+        "cls": "marquee-partner-logos",
+        "props": {
+         "padding": "10px 0px"
+        },
+        "style": {
+         "color": "#9ea4ad",
+         "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+         "fontSize": "20px",
+         "textAlign": "left",
+         "width": "100%",
+         "height": "48px",
+         "overflow": "hidden",
+         "maxWidth": "1312px",
+         "marginLeft": "auto",
+         "marginRight": "auto"
+        },
+        "kids": [
+         {
+          "d": 4,
+          "type": "column",
+          "name": "Row (track2)",
+          "cls": "track2",
+          "props": {
+           "padding": "0px"
+          },
+          "style": {
+           "color": "#9ea4ad",
+           "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+           "fontSize": "20px",
+           "textAlign": "left",
+           "overflow": "hidden",
+           "display": "flex",
+           "alignItems": "center"
+          },
+          "kids": [
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (copy-a2)",
+            "cls": "copy-a2",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "20px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "alignItems": "center",
+             "padding": "0px 72px 0px 0px",
+             "gap": "72px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 9
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 10
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 6
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 6
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 12
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 20
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 6
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 5
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (copy-a2)",
+            "cls": "copy-a2",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "20px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "alignItems": "center",
+             "padding": "0px 72px 0px 0px",
+             "gap": "72px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 9
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 10
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 6
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 6
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 12
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 20
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 6
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (institutions)",
+              "cls": "institutions",
+              "props": {
+               "html": 5
+              },
+              "style": {
+               "color": "#9ea4ad",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "20px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "28px"
+              },
+              "kids": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": 0,
+  "type": "section",
+  "name": "Section (hero) · Mobile",
+  "cls": "hero",
+  "hidden": {
+   "desktop": true
+  },
+  "props": {
+   "layout": "1",
+   "columns": 1
+  },
+  "style": {
+   "color": "#9ea4ad",
+   "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+   "fontSize": "14px",
+   "textAlign": "left",
+   "width": "100%",
+   "position": "relative",
+   "backgroundColor": "#11161d",
+   "overflow": "hidden",
+   "display": "flex",
+   "flexDirection": "column",
+   "alignItems": "flex-start",
+   "padding": "92px 16px 40px",
+   "boxSizing": "border-box",
+   "isolation": "isolate",
+   "gap": "24px"
+  },
+  "kids": [
+   {
+    "d": 1,
+    "type": "column",
+    "name": "Column (hero)",
+    "cls": "",
+    "props": {
+     "padding": "0px",
+     "span": 12
+    },
+    "style": {},
+    "kids": [
+     {
+      "d": 2,
+      "type": "column",
+      "name": "Group (hero-showcase)",
+      "cls": "hero-showcase",
+      "props": {
+       "padding": "0px"
+      },
+      "style": {
+       "color": "#c9ced5",
+       "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+       "fontSize": "14px",
+       "textAlign": "left",
+       "display": "flex",
+       "flexDirection": "column",
+       "alignItems": "flex-start",
+       "gap": "20px"
+      },
+      "kids": [
+       {
+        "d": 3,
+        "type": "tabs",
+        "name": "Tabs (tabs)",
+        "cls": "tabs",
+        "props": {},
+        "style": {},
+        "kids": []
+       },
+       {
+        "d": 3,
+        "type": "column",
+        "name": "Group (hero-row)",
+        "cls": "hero-row",
+        "props": {
+         "padding": "0px"
+        },
+        "style": {
+         "color": "#c9ced5",
+         "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+         "fontSize": "16px",
+         "textAlign": "left",
+         "overflow": "hidden",
+         "display": "flex",
+         "flexDirection": "column",
+         "alignItems": "flex-start",
+         "gap": "20px"
+        },
+        "kids": [
+         {
+          "d": 4,
+          "type": "column",
+          "name": "Group (copy)",
+          "cls": "copy",
+          "props": {
+           "padding": "0px"
+          },
+          "style": {
+           "color": "#c9ced5",
+           "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+           "fontSize": "16px",
+           "textAlign": "left",
+           "overflow": "hidden",
+           "display": "flex",
+           "flexDirection": "column",
+           "alignItems": "flex-start",
+           "gap": "20px"
+          },
+          "kids": [
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (eyebrow)",
+            "cls": "eyebrow",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#c9ced5",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "12px",
+             "textAlign": "left",
+             "borderRadius": "999px",
+             "backgroundColor": "#1d242e",
+             "border": "1px solid #363c46",
+             "overflow": "hidden",
+             "display": "flex",
+             "alignItems": "center",
+             "padding": "8px 14px",
+             "gap": "8px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "spacer",
+              "name": "Shape (ellipse)",
+              "cls": "ellipse",
+              "props": {},
+              "style": {
+               "color": "#c9ced5",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "12px",
+               "textAlign": "left",
+               "height": "8px",
+               "width": "8px",
+               "borderRadius": "50%",
+               "backgroundColor": "#6eba83"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (online-courses)",
+              "cls": "online-courses",
+              "props": {
+               "html": 28
+              },
+              "style": {
+               "color": "#c9ced5",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "12px",
+               "textAlign": "left",
+               "fontWeight": "600",
+               "lineHeight": "16px"
+              },
+              "kids": []
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Group (headline)",
+            "cls": "headline",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#f8f9fb",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "40px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "flexDirection": "column",
+             "alignItems": "flex-start"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "text",
+              "name": "Text (headline2)",
+              "cls": "headline2",
+              "props": {
+               "html": 19
+              },
+              "style": {
+               "color": "#f8f9fb",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "40px",
+               "textAlign": "left",
+               "fontWeight": "800",
+               "lineHeight": "52px",
+               "letterSpacing": "-0.02em"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "column",
+              "name": "Group (word-rotator)",
+              "cls": "word-rotator",
+              "props": {
+               "padding": "0px 0px"
+              },
+              "style": {
+               "color": "#d9a7b2",
+               "fontFamily": "Playfair Display, Arial, sans-serif",
+               "fontSize": "40px",
+               "textAlign": "left",
+               "width": "358px",
+               "height": "80px",
+               "overflow": "hidden"
+              },
+              "kids": [
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Rich Text (words)",
+                "cls": "words",
+                "props": {
+                 "html": 439
+                },
+                "style": {
+                 "color": "#d9a7b2",
+                 "fontFamily": "Playfair Display, Arial, sans-serif",
+                 "fontSize": "40px",
+                 "textAlign": "left",
+                 "overflow": "hidden",
+                 "display": "flex",
+                 "flexDirection": "column",
+                 "alignItems": "flex-start"
+                },
+                "kids": []
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (subhead)",
+            "cls": "subhead",
+            "props": {
+             "html": 118
+            },
+            "style": {
+             "color": "#c9ced5",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "17px",
+             "textAlign": "left",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Group (ctas)",
+            "cls": "ctas",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#fff",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "16px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "flexDirection": "column",
+             "alignItems": "flex-start",
+             "gap": "10px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "button",
+              "name": "Button (Book a free lesson)",
+              "cls": "book-a-free-lesson",
+              "props": {},
+              "style": {
+               "color": "#fff",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "boxShadow": "0px 6px 18px -6px rgba(18, 23, 28, 0.16)",
+               "borderRadius": "999px",
+               "backgroundColor": "#bf6a7d",
+               "display": "flex",
+               "alignItems": "center",
+               "justifyContent": "center"
+              },
+              "kids": []
+             },
+             {
+              "d": 6,
+              "type": "button",
+              "name": "Button (Explore courses)",
+              "cls": "button",
+              "props": {},
+              "style": {
+               "color": "#d9a7b2",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "borderRadius": "999px",
+               "border": "1.5px solid #cd8a99",
+               "display": "flex",
+               "alignItems": "center",
+               "justifyContent": "center"
+              },
+              "kids": []
+             }
+            ]
+           },
+           {
+            "d": 5,
+            "type": "column",
+            "name": "Row (social-proof)",
+            "cls": "social-proof",
+            "props": {
+             "padding": "0px"
+            },
+            "style": {
+             "color": "#f8f9fb",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "16px",
+             "textAlign": "left",
+             "overflow": "hidden",
+             "display": "flex",
+             "alignItems": "center",
+             "gap": "14px"
+            },
+            "kids": [
+             {
+              "d": 6,
+              "type": "column",
+              "name": "Row (avatars)",
+              "cls": "avatars",
+              "props": {
+               "padding": "0px"
+              },
+              "style": {
+               "color": "#f8f9fb",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "overflow": "hidden",
+               "display": "flex",
+               "alignItems": "flex-start"
+              },
+              "kids": [
+               {
+                "d": 7,
+                "type": "image",
+                "name": "Image (frame-icon)",
+                "cls": "frame-icon",
+                "props": {
+                 "src": "http://127.0.0.1:8000/storage/builder/frame_dyUKjS1G.png",
+                 "alt": ""
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "16px",
+                 "textAlign": "left",
+                 "height": "40px",
+                 "width": "40px",
+                 "borderRadius": "24px",
+                 "objectFit": "cover",
+                 "overflow": "hidden"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "image",
+                "name": "Image (frame-icon2)",
+                "cls": "frame-icon2",
+                "props": {
+                 "src": "http://127.0.0.1:8000/storage/builder/frame-1_37EHd3Hr.png",
+                 "alt": ""
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "16px",
+                 "textAlign": "left",
+                 "height": "40px",
+                 "width": "40px",
+                 "borderRadius": "24px",
+                 "objectFit": "cover",
+                 "marginLeft": "-12px",
+                 "overflow": "hidden"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "image",
+                "name": "Image (frame-icon2)",
+                "cls": "frame-icon2",
+                "props": {
+                 "src": "http://127.0.0.1:8000/storage/builder/frame-2_fSqfDtlO.png",
+                 "alt": ""
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "16px",
+                 "textAlign": "left",
+                 "height": "40px",
+                 "width": "40px",
+                 "borderRadius": "24px",
+                 "objectFit": "cover",
+                 "marginLeft": "-12px",
+                 "overflow": "hidden"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "image",
+                "name": "Image (frame-icon2)",
+                "cls": "frame-icon2",
+                "props": {
+                 "src": "http://127.0.0.1:8000/storage/builder/frame-3_j3DVi0RK.png",
+                 "alt": ""
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "16px",
+                 "textAlign": "left",
+                 "height": "40px",
+                 "width": "40px",
+                 "borderRadius": "24px",
+                 "objectFit": "cover",
+                 "marginLeft": "-12px",
+                 "overflow": "hidden"
+                },
+                "kids": []
+               }
+              ]
+             },
+             {
+              "d": 6,
+              "type": "column",
+              "name": "Group (text)",
+              "cls": "text",
+              "props": {
+               "padding": "0px"
+              },
+              "style": {
+               "color": "#f8f9fb",
+               "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+               "fontSize": "16px",
+               "textAlign": "left",
+               "overflow": "hidden",
+               "display": "flex",
+               "flexDirection": "column",
+               "alignItems": "flex-start"
+              },
+              "kids": [
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (label)",
+                "cls": "label",
+                "props": {
+                 "html": 17
+                },
+                "style": {
+                 "color": "#f8f9fb",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "16px",
+                 "textAlign": "left",
+                 "fontWeight": "600",
+                 "lineHeight": "24px"
+                },
+                "kids": []
+               },
+               {
+                "d": 7,
+                "type": "text",
+                "name": "Text (trust-arab-academy)",
+                "cls": "trust-arab-academy",
+                "props": {
+                 "html": 28
+                },
+                "style": {
+                 "color": "#c9ced5",
+                 "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+                 "fontSize": "14px",
+                 "textAlign": "left",
+                 "lineHeight": "20px"
+                },
+                "kids": []
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "d": 4,
+          "type": "custom-html",
+          "name": "Visual Block (visual)",
+          "cls": "",
+          "props": {
+           "html": 3141,
+           "tag": "div",
+           "width": ""
+          },
+          "style": {},
+          "kids": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "d": 2,
+      "type": "text",
+      "name": "Text (trusted-by-100)",
+      "cls": "trusted-by-100",
+      "props": {
+       "html": 28
+      },
+      "style": {
+       "color": "#9ea4ad",
+       "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+       "fontSize": "14px",
+       "textAlign": "left",
+       "fontWeight": "600",
+       "lineHeight": "20px"
+      },
+      "kids": []
+     },
+     {
+      "d": 2,
+      "type": "column",
+      "name": "Group (marquee-partner-logos)",
+      "cls": "marquee-partner-logos",
+      "props": {
+       "padding": "10px 0px"
+      },
+      "style": {
+       "color": "#9ea4ad",
+       "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+       "fontSize": "18px",
+       "textAlign": "left",
+       "width": "374px",
+       "height": "48px",
+       "overflow": "hidden"
+      },
+      "kids": [
+       {
+        "d": 3,
+        "type": "column",
+        "name": "Row (track2)",
+        "cls": "track2",
+        "props": {
+         "padding": "0px"
+        },
+        "style": {
+         "color": "#9ea4ad",
+         "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+         "fontSize": "18px",
+         "textAlign": "left",
+         "overflow": "hidden",
+         "display": "flex",
+         "alignItems": "center"
+        },
+        "kids": [
+         {
+          "d": 4,
+          "type": "column",
+          "name": "Row (copy-a2)",
+          "cls": "copy-a2",
+          "props": {
+           "padding": "0px"
+          },
+          "style": {
+           "color": "#9ea4ad",
+           "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+           "fontSize": "18px",
+           "textAlign": "left",
+           "overflow": "hidden",
+           "display": "flex",
+           "alignItems": "center",
+           "padding": "0px 72px 0px 0px",
+           "gap": "72px"
+          },
+          "kids": [
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 9
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 10
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 6
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 6
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 12
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 20
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 6
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 5
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           }
+          ]
+         },
+         {
+          "d": 4,
+          "type": "column",
+          "name": "Row (copy-a2)",
+          "cls": "copy-a2",
+          "props": {
+           "padding": "0px"
+          },
+          "style": {
+           "color": "#9ea4ad",
+           "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+           "fontSize": "18px",
+           "textAlign": "left",
+           "overflow": "hidden",
+           "display": "flex",
+           "alignItems": "center",
+           "padding": "0px 72px 0px 0px",
+           "gap": "72px"
+          },
+          "kids": [
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 9
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 10
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 6
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 6
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 12
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 20
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 6
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           },
+           {
+            "d": 5,
+            "type": "text",
+            "name": "Text (logo-cambridge)",
+            "cls": "logo-cambridge",
+            "props": {
+             "html": 5
+            },
+            "style": {
+             "color": "#9ea4ad",
+             "fontFamily": "Plus Jakarta Sans, Arial, sans-serif",
+             "fontSize": "18px",
+             "textAlign": "left",
+             "fontWeight": "600",
+             "lineHeight": "26px"
+            },
+            "kids": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

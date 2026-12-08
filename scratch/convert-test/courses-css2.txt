@@ -1,0 +1,289 @@
+.featured-courses {
+  	width: 100%;
+  	position: relative;
+  	background-color: var(--color-whitesmoke-100);
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	padding: 120px var(--padding-0);
+  	box-sizing: border-box;
+  	isolation: isolate;
+  	gap: 56px;
+  	text-align: left;
+  	font-size: var(--fs-16);
+  	color: var(--color-gray);
+  	font-family: var(--font-plus-jakarta-sans);
+}
+.corner-ornament-tl {
+  	width: 560px;
+  	height: 560px;
+  	position: absolute;
+  	margin: 0 !important;
+  	top: 448px;
+  	left: -112px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+  	transform:  rotate(-90deg);
+  	transform-origin: 0 0;
+  	z-index: 0;
+}
+.lattice-icon {
+  	position: absolute;
+  	height: 100%;
+  	width: 100%;
+  	top: 0%;
+  	right: 0%;
+  	bottom: 0%;
+  	left: 0%;
+  	max-width: 100%;
+  	overflow: hidden;
+  	max-height: 100%;
+  	transform:  rotate(90deg);
+  	opacity: 0.16;
+}
+.fade-matches-section-bg {
+  	position: absolute;
+  	height: 100%;
+  	width: 100%;
+  	top: 0%;
+  	right: 0%;
+  	bottom: 0%;
+  	left: 0%;
+  	background: radial-gradient(100% 100% at 100% 0%, rgba(248, 249, 251, 0), rgba(248, 249, 251, 0.15) 35%, rgba(248, 249, 251, 0.8) 70%, var(--color-whitesmoke-100) 90%, var(--color-whitesmoke-100));
+}
+.inner {
+  	width: 1200px;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 48px;
+  	z-index: 1;
+  	flex-shrink: 0;
+}
+.section-header {
+  	align-self: stretch;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 16px;
+  	text-align: center;
+  	font-size: var(--fs-48);
+}
+.online-arabic-courses-container {
+  	position: relative;
+  	letter-spacing: -0.02em;
+  	line-height: 56px;
+}
+.online-arabic {
+  	line-height: 56px;
+}
+.courses {
+  	font-size: 58px;
+  	font-family: var(--font-playfair-display);
+  	color: var(--color-indianred);
+  	line-height: 56px;
+}
+.arabic-for-teens {
+  	width: 720px;
+  	position: relative;
+  	font-size: 18px;
+  	line-height: var(--lh-28);
+  	color: var(--color-darkslategray);
+  	display: inline-block;
+}
+.featured-courses-tabs {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 40px;
+  	color: var(--color-darkslategray);
+}
+.tabs {
+  	border-radius: var(--br-999);
+  	background-color: var(--color-white);
+  	border: 1px solid var(--color-whitesmoke-200);
+  	overflow: hidden;
+  	display: flex;
+  	align-items: flex-start;
+  	padding: 6px;
+  	gap: var(--gap-8);
+}
+.tab-msa {
+  	border-radius: var(--br-999);
+  	background-color: var(--color-indianred);
+  	overflow: hidden;
+  	display: flex;
+  	align-items: flex-start;
+  	padding: var(--padding-12) var(--padding-24);
+  	color: var(--color-white);
+}
+.msa {
+  	position: relative;
+  	line-height: var(--lh-24);
+  	font-weight: 600;
+}
+.tab-eca {
+  	border-radius: var(--br-999);
+  	overflow: hidden;
+  	display: flex;
+  	align-items: flex-start;
+  	padding: var(--padding-12) var(--padding-24);
+}
+.cards {
+  	align-self: stretch;
+  	height: 562px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+  	display: flex;
+  	align-items: flex-start;
+  	gap: 24px;
+  	font-size: var(--fs-14);
+  	color: var(--color-gray);
+}
+.course-card-v2 {
+  	align-self: stretch;
+  	flex: 1;
+  	border-radius: var(--br-24);
+  	background-color: var(--color-white);
+  	border: 1px solid var(--color-whitesmoke-200);
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	padding: var(--padding-20);
+  	gap: var(--gap-20);
+}
+.image {
+  	align-self: stretch;
+  	height: 236px;
+  	position: relative;
+  	border-radius: var(--br-16);
+  	overflow: hidden;
+  	flex-shrink: 0;
+  	background-size: cover;
+  	background-repeat: no-repeat;
+  	background-position: top;
+}
+.tag {
+  	position: absolute;
+  	top: 16px;
+  	left: 16px;
+  	border-radius: var(--br-8);
+  	background-color: var(--color-white);
+  	overflow: hidden;
+  	display: flex;
+  	align-items: flex-start;
+  	padding: 7px var(--padding-14);
+}
+.tag-text {
+  	position: relative;
+  	line-height: var(--lh-20);
+  	font-weight: 600;
+}
+.title-row {
+  	align-self: stretch;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: flex-start;
+  	gap: var(--gap-12);
+  	font-size: var(--fs-20);
+}
+.title {
+  	flex: 1;
+  	position: relative;
+  	line-height: var(--lh-28);
+  	font-weight: 600;
+}
+.price {
+  	position: relative;
+  	line-height: var(--lh-28);
+  	font-weight: 600;
+}
+.teacher {
+  	align-self: stretch;
+  	flex: 1;
+  	position: relative;
+  	font-size: var(--fs-16);
+  	line-height: var(--lh-24);
+  	color: var(--color-darkslategray);
+}
+.info-box {
+  	align-self: stretch;
+  	border-radius: var(--br-12);
+  	background-color: var(--color-whitesmoke-100);
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	padding: var(--padding-16);
+  	color: var(--color-darkslategray);
+}
+.lessons {
+  	flex: 1.1093;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	gap: var(--gap-10);
+}
+.icon {
+  	height: var(--height-24);
+  	width: var(--width-24);
+  	position: relative;
+}
+.text {
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+}
+.label {
+  	position: relative;
+  	line-height: var(--lh-20);
+}
+.lessons-value {
+  	position: relative;
+  	font-size: var(--fs-16);
+  	line-height: var(--lh-24);
+  	font-weight: 600;
+  	color: var(--color-gray);
+}
+.divider {
+  	height: var(--height-36);
+  	width: var(--width-1);
+  	position: relative;
+  	background-color: var(--color-gainsboro);
+}
+.duration {
+  	flex: 1;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	padding: var(--padding-0) var(--padding-0) var(--padding-0) var(--padding-16);
+  	gap: var(--gap-10);
+}
+.button {
+  	align-self: stretch;
+  	border-radius: var(--br-999);
+  	border: 1.5px solid var(--color-indianred);
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: var(--padding-12) var(--padding-24);
+  	font-size: var(--fs-16);
+  	color: var(--color-indianred);
+}
+.view-all {
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	gap: var(--gap-8);
+  	cursor: pointer;
+  	color: var(--color-indianred);
+}
+.icon7 {
+  	height: 18px;
+  	width: 18px;
+  	position: relative;
+}

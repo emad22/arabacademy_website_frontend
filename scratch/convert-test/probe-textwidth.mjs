@@ -1,0 +1,28 @@
+const PORT = 9444;
+const tab = await (await fetch(`http://127.0.0.1:${PORT}/json/new?about:blank`, { method: "PUT" })).json();
+const ws = new WebSocket(tab.webSocketDebuggerUrl);
+await new Promise((res, rej) => { ws.onopen = res; ws.onerror = rej; });
+let id = 0; const pending = new Map();
+ws.onmessage = (ev) => { const m = JSON.parse(ev.data); if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); } };
+const send = (method, params = {}) => new Promise((r) => { const mid = ++id; pending.set(mid, r); ws.send(JSON.stringify({ id: mid, method, params })); });
+const evalIn = async (expression) => { const r = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true }); return r.result?.result?.value; };
+await send("Runtime.enable");
+await send("Page.navigate", { url: "http://localhost:3000/en" });
+await new Promise((r) => setTimeout(r, 3500));
+const out = await evalIn(`(async () => {
+  const link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap";
+  document.head.appendChild(link);
+  await new Promise((r) => { link.onload = r; setTimeout(r, 2500); });
+  await document.fonts.load("800 64px 'Plus Jakarta Sans'");
+  const span = document.createElement("span");
+  span.textContent = "Learn Arabic online";
+  span.style.cssText = "position:absolute;left:-9999px;font-family:'Plus Jakarta Sans',Arial,sans-serif;font-size:64px;font-weight:800;letter-spacing:-0.02em;white-space:nowrap;";
+  document.body.appendChild(span);
+  const w = span.getBoundingClientRect().width;
+  span.style.fontSize = "54px"; const w54 = span.getBoundingClientRect().width;
+  return { w64: Math.round(w), w54: Math.round(w54), loaded: document.fonts.check("800 64px 'Plus Jakarta Sans'") };
+})()`);
+console.log(JSON.stringify(out));
+process.exit(0);

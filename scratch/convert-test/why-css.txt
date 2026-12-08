@@ -1,0 +1,310 @@
+.why-choose {
+  	width: 100%;
+  	position: relative;
+  	background-color: var(--color-white);
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	padding: 120px 0px;
+  	box-sizing: border-box;
+  	isolation: isolate;
+  	gap: 56px;
+  	text-align: left;
+  	font-size: var(--fs-48);
+  	color: var(--color-gray);
+  	font-family: var(--font-plus-jakarta-sans);
+}
+.corner-ornament-tr {
+  	width: 560px;
+  	height: 560px;
+  	position: absolute;
+  	margin: 0 !important;
+  	top: -112px;
+  	left: 992px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+  	z-index: 0;
+}
+.lattice-icon {
+  	position: absolute;
+  	height: 100%;
+  	width: 100%;
+  	top: 0%;
+  	right: 0%;
+  	bottom: 0%;
+  	left: 0%;
+  	max-width: 100%;
+  	overflow: hidden;
+  	max-height: 100%;
+  	opacity: 0.16;
+}
+.fade-matches-section-bg {
+  	position: absolute;
+  	height: 100%;
+  	width: 100%;
+  	top: 0%;
+  	right: 0%;
+  	bottom: 0%;
+  	left: 0%;
+  	background: radial-gradient(100% 100% at 100% 0%, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.15) 35%, rgba(255, 255, 255, 0.8) 70%, var(--color-white) 90%, var(--color-white));
+}
+.inner {
+  	width: 1200px;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	gap: 56px;
+  	z-index: 1;
+  	flex-shrink: 0;
+}
+.section-header {
+  	align-self: stretch;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: var(--gap-16);
+  	text-align: center;
+}
+.why-learners-choose-container {
+  	position: relative;
+  	letter-spacing: -0.02em;
+  	line-height: 56px;
+}
+.why-learners {
+  	line-height: 56px;
+}
+.choose {
+  	font-size: 58px;
+  	font-family: var(--font-playfair-display);
+  	color: var(--color-indianred);
+  	line-height: 56px;
+}
+.the-trusted-way {
+  	width: 720px;
+  	position: relative;
+  	font-size: var(--fs-18);
+  	line-height: var(--lh-28);
+  	color: var(--color-darkslategray);
+  	display: inline-block;
+}
+.why-bento {
+  	align-self: stretch;
+  	height: var(--height-460);
+  	position: relative;
+  	font-size: var(--fs-24);
+  	color: var(--color-whitesmoke);
+}
+.card-live {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	border-radius: var(--br-24);
+  	background-color: var(--color-gray);
+  	width: 560px;
+  	height: var(--height-460);
+  	overflow: hidden;
+}
+.photo-icon {
+  	position: absolute;
+  	height: 100%;
+  	width: 100%;
+  	top: 0px;
+  	right: 0px;
+  	bottom: 0px;
+  	left: 0px;
+  	max-width: 100%;
+  	overflow: hidden;
+  	max-height: 100%;
+  	object-fit: cover;
+}
+.dark-content {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	width: var(--width-296);
+  	height: var(--height-460);
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: space-between;
+  	padding: var(--padding-40);
+  	box-sizing: border-box;
+  	gap: 0px;
+  	opacity: var(--opacity-0);
+}
+.top {
+  	align-self: stretch;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	gap: var(--gap-24);
+}
+.icon {
+  	width: 44px;
+  	height: 44px;
+  	position: relative;
+}
+.title {
+  	align-self: stretch;
+  	position: relative;
+  	line-height: var(--lh-32);
+  	font-weight: 600;
+}
+.description {
+  	align-self: stretch;
+  	position: relative;
+  	font-size: var(--fs-18);
+  	line-height: var(--lh-28);
+  	color: var(--color-lightgray);
+}
+.callout {
+  	position: absolute;
+  	bottom: 24px;
+  	left: 24px;
+  	border-radius: var(--br-16);
+  	background-color: var(--color-palevioletred);
+  	width: 512px;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	padding: var(--padding-28);
+  	box-sizing: border-box;
+  	gap: var(--gap-12);
+  	color: var(--color-white);
+}
+.row {
+  	align-self: stretch;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	gap: var(--gap-16);
+}
+.icon2 {
+  	height: var(--height-40);
+  	width: var(--width-40);
+  	position: relative;
+}
+.callout-title {
+  	flex: 1;
+  	position: relative;
+  	line-height: var(--lh-32);
+  	font-weight: 600;
+}
+.callout-text {
+  	align-self: stretch;
+  	position: relative;
+  	font-size: var(--fs-16);
+  	line-height: var(--lh-24);
+  	opacity: 0.9;
+}
+.card-curriculum {
+  	position: absolute;
+  	top: 0px;
+  	left: 584px;
+  	border-radius: var(--br-24);
+  	background-color: var(--color-gray);
+  	width: var(--width-296);
+  	height: var(--height-460);
+  	overflow: hidden;
+}
+.photo-icon2 {
+  	position: absolute;
+  	height: 100%;
+  	width: 100%;
+  	top: 0px;
+  	right: 0px;
+  	bottom: 0px;
+  	left: 0px;
+  	max-width: 100%;
+  	overflow: hidden;
+  	max-height: 100%;
+  	object-fit: cover;
+  	opacity: var(--opacity-0);
+  	flex-shrink: 0;
+}
+.dark-content2 {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	width: var(--width-296);
+  	height: var(--height-460);
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: space-between;
+  	padding: var(--padding-40);
+  	box-sizing: border-box;
+  	gap: 0px;
+  	flex-shrink: 0;
+}
+.callout2 {
+  	position: absolute;
+  	bottom: -172px;
+  	left: 24px;
+  	border-radius: var(--br-16);
+  	background-color: var(--color-palevioletred);
+  	width: 512px;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	padding: var(--padding-28);
+  	box-sizing: border-box;
+  	gap: var(--gap-12);
+  	opacity: var(--opacity-0);
+  	flex-shrink: 0;
+  	color: var(--color-white);
+}
+.card-certified {
+  	position: absolute;
+  	top: 0px;
+  	left: 904px;
+  	border-radius: var(--br-24);
+  	background-color: var(--color-gray);
+  	width: var(--width-296);
+  	height: var(--height-460);
+  	overflow: hidden;
+}
+.stat-strip {
+  	align-self: stretch;
+  	border-radius: var(--br-24);
+  	background-color: var(--color-lavenderblush);
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: space-between;
+  	padding: var(--padding-28) 48px;
+  	gap: 20px;
+  	font-size: var(--fs-40);
+  	color: var(--color-indianred);
+}
+.div {
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	gap: var(--gap-14);
+}
+.b {
+  	position: relative;
+  	letter-spacing: -0.01em;
+  	line-height: var(--lh-48);
+}
+.institutions-trust-arab {
+  	position: relative;
+  	font-size: var(--fs-16);
+  	line-height: var(--lh-24);
+  	color: var(--color-darkslategray);
+}
+.divider {
+  	height: var(--height-40);
+  	width: var(--width-1);
+  	position: relative;
+  	background-color: var(--color-gainsboro);
+}

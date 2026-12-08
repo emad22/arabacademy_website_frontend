@@ -1,0 +1,20 @@
+﻿// Type declarations for GrapesJS plugins without bundled TypeScript types
+declare module 'grapesjs-tabs';
+declare module 'grapesjs-touch';
+declare module 'grapesjs-parser-postcss';
+declare module 'grapesjs-tooltip';
+declare module 'grapesjs-tui-image-editor';
+declare module 'grapesjs-typed';
+declare module 'grapesjs-style-bg';
+declare module 'grapesjs-component-countdown';
+declare module 'grapesjs-plugin-export';
+declare module 'grapesjs-custom-code';
+declare module 'grapesjs-plugin-ckeditor';
+declare module 'grapesjs-navbar';
+declare module 'grapesjs-style-gradient';
+declare module 'grapesjs-style-filter';
+declare module 'grapesjs-blocks-flexbox';
+declare module 'grapesjs-lory-slider';
+declare module 'grapesjs-ui-suggest-classes';
+declare module 'grapesjs-click';
+declare module 'grapesjs-float';

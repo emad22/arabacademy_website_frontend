@@ -1,0 +1,147 @@
+/* ==========================================================================
+   Central Animations Stylesheet
+   ==========================================================================
+   كل الأنيميشن الخاصة بالموقع في مكان واحد.
+   يعتمد على الـ @keyframes الموجودة في motion.css ويضيف عليها:
+   1. أنيميشن ظهور مع الـ Scroll عبر [data-animate="..."]
+   2. أنيميشن تفاعل (Hover) عبر [data-hover="..."]
+   3. أنيميشن مستمر (Loop) عبر [data-loop="..."]
+   4. قسم مخصص لقواعد CSS تلقائية لأي عنصر أو كلاس في الموقع.
+   ========================================================================== */
+
+:root {
+  --anim-duration: 600ms;
+  --anim-duration-fast: 350ms;
+  --anim-duration-slow: 900ms;
+  --anim-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --anim-delay: 0ms;
+}
+
+/* --------------------------------------------------------------------------
+   1. Scroll / Entrance Animations ([data-animate])
+   -------------------------------------------------------------------------- */
+[data-animate][data-animate-state="pending"] {
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+[data-animate][data-animate-state="visible"] {
+  will-change: auto;
+}
+
+[data-animate="fade"][data-animate-state="visible"] {
+  animation: aa-fade-in var(--anim-duration) var(--anim-ease) var(--anim-delay) both;
+}
+
+[data-animate="fade-up"][data-animate-state="visible"] {
+  animation: aa-fade-up var(--anim-duration) var(--anim-ease) var(--anim-delay) both;
+}
+
+[data-animate="fade-down"][data-animate-state="visible"] {
+  animation: aa-fade-down var(--anim-duration) var(--anim-ease) var(--anim-delay) both;
+}
+
+[data-animate="fade-left"][data-animate-state="visible"] {
+  animation: aa-fade-left var(--anim-duration) var(--anim-ease) var(--anim-delay) both;
+}
+
+[data-animate="fade-right"][data-animate-state="visible"] {
+  animation: aa-fade-right var(--anim-duration) var(--anim-ease) var(--anim-delay) both;
+}
+
+[data-animate="zoom-in"][data-animate-state="visible"] {
+  animation: aa-zoom-in var(--anim-duration) var(--anim-ease) var(--anim-delay) both;
+}
+
+[data-animate="zoom-out"][data-animate-state="visible"] {
+  animation: aa-zoom-out var(--anim-duration) var(--anim-ease) var(--anim-delay) both;
+}
+
+[data-animate="bounce-in"][data-animate-state="visible"] {
+  animation: aa-bounce-in var(--anim-duration) var(--anim-ease) var(--anim-delay) both;
+}
+
+/* Speed variants */
+[data-animate-speed="fast"] {
+  --anim-duration: var(--anim-duration-fast);
+}
+
+[data-animate-speed="slow"] {
+  --anim-duration: var(--anim-duration-slow);
+}
+
+/* --------------------------------------------------------------------------
+   2. Hover Animations ([data-hover])
+   -------------------------------------------------------------------------- */
+[data-hover="lift"] {
+  transition: transform 240ms var(--anim-ease), box-shadow 240ms var(--anim-ease);
+}
+[data-hover="lift"]:hover {
+  transform: translateY(-4px);
+}
+
+[data-hover="grow"] {
+  transition: transform 240ms var(--anim-ease);
+}
+[data-hover="grow"]:hover {
+  transform: scale(1.03);
+}
+
+[data-hover="shrink"] {
+  transition: transform 240ms var(--anim-ease);
+}
+[data-hover="shrink"]:hover {
+  transform: scale(0.97);
+}
+
+[data-hover="glow"] {
+  transition: box-shadow 240ms var(--anim-ease);
+}
+[data-hover="glow"]:hover {
+  box-shadow: 0 0 0 3px rgba(156, 36, 68, 0.14), 0 12px 32px -6px rgba(156, 36, 68, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   3. Loop Animations ([data-loop])
+   -------------------------------------------------------------------------- */
+[data-loop="float"] {
+  animation: aa-loop-float 3s ease-in-out infinite;
+}
+
+[data-loop="pulse"] {
+  animation: aa-loop-pulse 2.4s ease-in-out infinite;
+}
+
+[data-loop="spin"] {
+  animation: aa-loop-spin 8s linear infinite;
+}
+
+[data-loop="bounce"] {
+  animation: aa-loop-bounce 2s ease infinite;
+}
+
+/* --------------------------------------------------------------------------
+   4. Automatic CSS Rules (أضف هنا أي قواعد تتطبق تلقائياً على العناصر)
+   --------------------------------------------------------------------------
+   أمثلة:
+   - تطبيق أنيميشن hover على كل الكروت:
+     .my-card { transition: transform 240ms var(--anim-ease), box-shadow 240ms var(--anim-ease); }
+     .my-card:hover { transform: translateY(-4px); }
+
+   - تطبيق أنيميشن دخول تلقائي على أي عنصر بدون data-animate:
+     .hero-title { animation: aa-fade-up 600ms var(--anim-ease) both; }
+   -------------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------
+   5. Accessibility: Respect Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  [data-animate],
+  [data-hover],
+  [data-loop] {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

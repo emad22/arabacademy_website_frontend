@@ -1,0 +1,1 @@
+export default function Page() { return (<div className="p-8"><h1 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Exams</h1><div className="bg-white dark:bg-gray-900 rounded-2xl border border-gray-200 dark:border-gray-700 p-16 text-center"><div className="text-6xl mb-4">🚧</div><p className="text-gray-400">Exams module coming soon.</p></div></div>); }

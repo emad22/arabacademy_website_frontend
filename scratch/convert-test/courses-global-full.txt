@@ -1,0 +1,94 @@
+body {
+  	margin: 0;
+  	line-height: normal;
+}
+
+
+:root {
+  	
+  	/* Common Style Variables */
+  	
+  	/* Color */
+  	--color-darkgray: #9ea4ad;
+  	--color-darkseagreen: #6eba83;
+  	--color-darkslategray-100: #363c46;
+  	--color-darkslategray-200: #262e3a;
+  	--color-gray-100: #1d242e;
+  	--color-gray-200: #11161d;
+  	--color-indianred: #aa3a53;
+  	--color-lightgray: #c9ced5;
+  	--color-mediumseagreen: #3fa45b;
+  	--color-mintcream: #f2f9f4;
+  	--color-palevioletred: #bf6a7d;
+  	--color-pink: #d9a7b2;
+  	--color-rosybrown: #cd8a99;
+  	--color-seagreen: #34864b;
+  	--color-slategray: #6f7681;
+  	--color-white: #fff;
+  	--color-whitesmoke-100: #f8f9fb;
+  	--color-whitesmoke-200: #f1f3f5;
+  	
+  	/* Gap */
+  	--gap-2: 2px;
+  	--gap-8: 8px;
+  	--gap-12: 12px;
+  	--gap-14: 14px;
+  	--gap-72: 72px;
+  	
+  	/* Padding */
+  	--padding-0: 0px;
+  	--padding-8: 8px;
+  	--padding-12: 12px;
+  	--padding-14: 14px;
+  	--padding-16: 16px;
+  	--padding-18: 18px;
+  	--padding-20: 20px;
+  	--padding-24: 24px;
+  	--padding-72: 72px;
+  	
+  	/* BorderRadius */
+  	--br-2: 2px;
+  	--br-4: 4px;
+  	--br-16: 16px;
+  	--br-24: 24px;
+  	--br-999: 999px;
+  	
+  	/* Font */
+  	--font-playfair-display: Playfair Display, Arial, sans-serif;
+  	--font-plus-jakarta-sans: Plus Jakarta Sans, Arial, sans-serif;
+  	
+  	/* FontSize */
+  	--fs-12: 12px;
+  	--fs-14: 14px;
+  	--fs-16: 16px;
+  	--fs-18: 18px;
+  	--fs-20: 20px;
+  	--fs-64: 64px;
+  	
+  	/* Shadows */
+  	--shadow-drop: 0px 4px 8px -2px rgba(29, 36, 46, 0.04), 0px 12px 24px -4px rgba(29, 36, 46, 0.1);
+  	
+  	/* WidthHeights */
+  	--height-4: 4px;
+  	--height-8: 8px;
+  	--height-22: 22px;
+  	--height-80: 80px;
+  	--width-12: 12px;
+  	--width-22: 22px;
+  	--width-28: 28px;
+  	
+  	/* LineHeights */
+  	--lh-16: 16px;
+  	--lh-20: 20px;
+  	--lh-24: 24px;
+  	--lh-28: 28px;
+  	--lh-80: 80px;
+  	
+  	/* LetterSpacings */
+  	--ls--0_02: -0.02;
+  	
+  	
+  	--left-0: 0px;
+  	--top-0: 0px;
+  	
+}

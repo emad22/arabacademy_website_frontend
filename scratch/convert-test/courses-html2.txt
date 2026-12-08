@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+  	<meta charset="utf-8">
+  	<meta name="viewport" content="initial-scale=1, width=device-width">
+  	
+  	
+  	<link rel="stylesheet" href="./global.css" />
+  	<link rel="stylesheet"  href="./index.css" />
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus Jakarta Sans:wght@400;600;700&display=swap" />
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair Display:ital,wght@1,400&display=swap" />
+  	
+  	
+  	
+</head>
+<body>
+  	
+  	<div class="featured-courses">
+    		<div class="corner-ornament-tl">
+      			<img class="lattice-icon" alt="">
+      			
+      			<div class="fade-matches-section-bg">
+      			</div>
+    		</div>
+    		<div class="inner">
+      			<div class="section-header">
+        				<div class="online-arabic-courses-container">
+          					<b class="online-arabic">Online Arabic </b>
+          					<i class="courses">courses</i>
+          					<b class="online-arabic"> for every goal</b>
+        				</div>
+        				<div class="arabic-for-teens">Arabic for teens & adults and Arabic for kids — structured from beginner to advanced and taught live by native teachers. Pick a program to see popular courses.</div>
+      			</div>
+      			<div class="featured-courses-tabs">
+        				<div class="tabs">
+          					<div class="tab-msa">
+            						<div class="msa">MSA</div>
+          					</div>
+          					<div class="tab-eca">
+            						<div class="msa">Egyptian Arabic</div>
+          					</div>
+          					<div class="tab-eca">
+            						<div class="msa">Teens</div>
+          					</div>
+          					<div class="tab-eca">
+            						<div class="msa">Kids</div>
+          					</div>
+        				</div>
+        				<div class="cards">
+          					<div class="course-card-v2">
+            						<div class="image">
+              							<div class="tag">
+                								<div class="tag-text">Modern Standard Arabic</div>
+              							</div>
+            						</div>
+            						<div class="title-row">
+              							<div class="title">MSA 100 · The Alphabet</div>
+              							<div class="price">$69/mo</div>
+            						</div>
+            						<div class="teacher">with Ustaza Mona Adel</div>
+            						<div class="info-box">
+              							<div class="lessons">
+                								<img class="icon" alt="">
+                								
+                								<div class="text">
+                  									<div class="label">Lessons</div>
+                  									<div class="lessons-value">24 lessons</div>
+                								</div>
+              							</div>
+              							<div class="divider">
+              							</div>
+              							<div class="duration">
+                								<img class="icon" alt="">
+                								
+                								<div class="text">
+                  									<div class="label">Duration</div>
+                  									<div class="lessons-value">6 weeks</div>
+                								</div>
+              							</div>
+            						</div>
+            						<div class="button">
+              							<div class="msa">View course</div>
+            						</div>
+          					</div>
+          					<div class="course-card-v2">
+            						<div class="image">
+              							<div class="tag">
+                								<div class="tag-text">Modern Standard Arabic</div>
+              							</div>
+            						</div>
+            						<div class="title-row">
+              							<div class="title">MSA 101 · Foundations</div>
+              							<div class="price">$69/mo</div>
+            						</div>
+            						<div class="teacher">with Ustaz Karim Fathy</div>
+            						<div class="info-box">
+              							<div class="lessons">
+                								<img class="icon" alt="">
+                								
+                								<div class="text">
+                  									<div class="label">Lessons</div>
+                  									<div class="lessons-value">30 lessons</div>
+                								</div>
+              							</div>
+              							<div class="divider">
+              							</div>
+              							<div class="duration">
+                								<img class="icon" alt="">
+                								
+                								<div class="text">
+                  									<div class="label">Duration</div>
+                  									<div class="lessons-value">8 weeks</div>
+                								</div>
+              							</div>
+            						</div>
+            						<div class="button">
+              							<div class="msa">View course</div>
+            						</div>
+          					</div>
+          					<div class="course-card-v2">
+            						<div class="image">
+              							<div class="tag">
+                								<div class="tag-text">Modern Standard Arabic</div>
+              							</div>
+            						</div>
+            						<div class="title-row">
+              							<div class="title">MSA 201 · Society</div>
+              							<div class="price">$69/mo</div>
+            						</div>
+            						<div class="teacher">with Ustaza Salma Hany</div>
+            						<div class="info-box">
+              							<div class="lessons">
+                								<img class="icon" alt="">
+                								
+                								<div class="text">
+                  									<div class="label">Lessons</div>
+                  									<div class="lessons-value">36 lessons</div>
+                								</div>
+              							</div>
+              							<div class="divider">
+              							</div>
+              							<div class="duration">
+                								<img class="icon" alt="">
+                								
+                								<div class="text">
+                  									<div class="label">Duration</div>
+                  									<div class="lessons-value">10 weeks</div>
+                								</div>
+              							</div>
+            						</div>
+            						<div class="button">
+              							<div class="msa">View course</div>
+            						</div>
+          					</div>
+        				</div>
+      			</div>
+      			<div class="view-all" id="viewAllContainer">
+        				<div class="msa">Browse all courses</div>
+        				<img class="icon7" alt="">
+        				
+      			</div>
+    		</div>
+  	</div>
+  	
+  	
+  	
+  	
+  	</body>
+</html>

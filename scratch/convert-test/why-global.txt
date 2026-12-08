@@ -1,0 +1,68 @@
+body {
+  	margin: 0;
+  	line-height: normal;
+}
+
+
+:root {
+  	
+  	/* Common Style Variables */
+  	
+  	/* Color */
+  	--color-darkslategray: #4a4e57;
+  	--color-gainsboro: #e3e6ea;
+  	--color-gray: #1d242e;
+  	--color-indianred: #aa3a53;
+  	--color-lavenderblush: #f9f1f3;
+  	--color-lightgray: #c9ced5;
+  	--color-palevioletred: #bf6a7d;
+  	--color-white: #fff;
+  	--color-whitesmoke: #f8f9fb;
+  	
+  	/* Gap */
+  	--gap-12: 12px;
+  	--gap-14: 14px;
+  	--gap-16: 16px;
+  	--gap-24: 24px;
+  	
+  	/* Padding */
+  	--padding-28: 28px;
+  	--padding-40: 40px;
+  	
+  	/* BorderRadius */
+  	--br-16: 16px;
+  	--br-24: 24px;
+  	
+  	/* Font */
+  	--font-playfair-display: Playfair Display, Arial, sans-serif;
+  	--font-plus-jakarta-sans: Plus Jakarta Sans, Arial, sans-serif;
+  	
+  	/* FontSize */
+  	--fs-16: 16px;
+  	--fs-18: 18px;
+  	--fs-24: 24px;
+  	--fs-40: 40px;
+  	--fs-48: 48px;
+  	
+  	/* WidthHeights */
+  	--height-40: 40px;
+  	--height-460: 460px;
+  	--width-1: 1px;
+  	--width-40: 40px;
+  	--width-296: 296px;
+  	
+  	/* LineHeights */
+  	--lh-24: 24px;
+  	--lh-28: 28px;
+  	--lh-32: 32px;
+  	--lh-48: 48px;
+  	
+  	/* Opacities */
+  	--opacity-0: 0;
+  	
+  	
+  	--left-0: 0px;
+  	--left-24: 24px;
+  	--top-0: 0px;
+  	
+}

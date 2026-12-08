@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<body>
+<pre id="out">running...</pre>
+<script type="module">
+import { convertHtmlToBuilderNodes } from "./htmlToBuilderNodes.js";
+
+const out = document.getElementById("out");
+const lines = [];
+
+function summarize(nodes) {
+  return nodes.map((n) => ({
+    type: n.type,
+    name: n.name,
+    className: n.className,
+    children: n.children ? summarize(n.children) : undefined,
+  }));
+}
+
+async function run(name, file) {
+  try {
+    const fixture = await fetch(file).then((r) => r.json());
+    const t0 = performance.now();
+    const nodes = convertHtmlToBuilderNodes(fixture.html, fixture.css, fixture.globalCss);
+    const ms = Math.round(performance.now() - t0);
+    let cloneErr = null;
+    try { structuredClone(nodes); } catch (e) { cloneErr = String(e); }
+    lines.push(`== ${name}: OK (${ms}ms) nodes=${nodes.length} clone=${cloneErr || "ok"}`);
+    lines.push(JSON.stringify(summarize(nodes), null, 1));
+    window.__docs = window.__docs || {};
+    window.__docs[name] = nodes;
+  } catch (e) {
+    lines.push(`== ${name}: THREW ${e && e.name}: ${e && e.message}`);
+    lines.push(e && e.stack ? e.stack : "(no stack)");
+  }
+}
+
+await run("hero", "./hero.json");
+await run("courses", "./courses.json");
+out.textContent = lines.join("\n");
+window.__done = true;
+</script>
+</body>
+</html>

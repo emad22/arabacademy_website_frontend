@@ -1,0 +1,170 @@
+state: READY
+select: {"value":"selected"}
+fill: {"err":"textarea not found","labels":["Desktop HTML","Desktop CSS"]}
+preview: {"value":"preview clicked"}
+probe: {
+ "innerW": 1425,
+ "srcdocLen": 24384,
+ "rootVars": {
+  "opacity0": "0"
+ },
+ "section": {
+  "w": 1425,
+  "h": 1097,
+  "opacity": "1",
+  "display": "flex",
+  "pos": "relative",
+  "bottom": "0px",
+  "left": "0px",
+  "top": "0px",
+  "font": "48px/\"Plus Jakarta Sans\"",
+  "bg": "rgb(255, 255, 255)"
+ },
+ "inner": {
+  "w": 1200,
+  "h": 857,
+  "opacity": "1",
+  "display": "flex",
+  "pos": "static",
+  "bottom": "auto",
+  "left": "auto",
+  "top": "auto",
+  "font": "48px/\"Plus Jakarta Sans\"",
+  "bg": "rgba(0, 0, 0, 0)"
+ },
+ "ornament": {
+  "w": 560,
+  "h": 560,
+  "opacity": "1",
+  "display": "block",
+  "pos": "absolute",
+  "bottom": "649px",
+  "left": "992px",
+  "top": "-112px",
+  "font": "48px/\"Plus Jakarta Sans\"",
+  "bg": "rgba(0, 0, 0, 0)"
+ },
+ "bento": {
+  "w": 1200,
+  "h": 460,
+  "opacity": "1",
+  "display": "block",
+  "pos": "relative",
+  "bottom": "0px",
+  "left": "0px",
+  "top": "0px",
+  "font": "24px/\"Plus Jakarta Sans\"",
+  "bg": "rgba(0, 0, 0, 0)"
+ },
+ "cardLive": {
+  "w": 560,
+  "h": 460,
+  "opacity": "1",
+  "display": "block",
+  "pos": "absolute",
+  "bottom": "0px",
+  "left": "0px",
+  "top": "0px",
+  "font": "24px/\"Plus Jakarta Sans\"",
+  "bg": "rgb(29, 36, 46)"
+ },
+ "darkContent": {
+  "w": 296,
+  "h": 460,
+  "opacity": "0",
+  "display": "flex",
+  "pos": "absolute",
+  "bottom": "0px",
+  "left": "0px",
+  "top": "0px",
+  "font": "24px/\"Plus Jakarta Sans\"",
+  "bg": "rgba(0, 0, 0, 0)"
+ },
+ "darkContent2": {
+  "w": 296,
+  "h": 460,
+  "opacity": "1",
+  "display": "flex",
+  "pos": "absolute",
+  "bottom": "0px",
+  "left": "0px",
+  "top": "0px",
+  "font": "24px/\"Plus Jakarta Sans\"",
+  "bg": "rgba(0, 0, 0, 0)"
+ },
+ "callout": {
+  "w": 512,
+  "h": 156,
+  "opacity": "1",
+  "display": "flex",
+  "pos": "absolute",
+  "bottom": "24px",
+  "left": "24px",
+  "top": "280px",
+  "font": "24px/\"Plus Jakarta Sans\"",
+  "bg": "rgb(191, 106, 125)"
+ },
+ "callout2": {
+  "w": 512,
+  "h": 156,
+  "opacity": "0",
+  "display": "flex",
+  "pos": "absolute",
+  "bottom": "-172px",
+  "left": "24px",
+  "top": "476px",
+  "font": "24px/\"Plus Jakarta Sans\"",
+  "bg": "rgb(191, 106, 125)"
+ },
+ "photo2": {
+  "w": 296,
+  "h": 460,
+  "opacity": "0",
+  "display": "block",
+  "pos": "absolute",
+  "bottom": "0px",
+  "left": "0px",
+  "top": "0px",
+  "font": "24px/\"Plus Jakarta Sans\"",
+  "bg": "rgba(0, 0, 0, 0)"
+ },
+ "statStrip": {
+  "w": 1200,
+  "h": 152,
+  "opacity": "1",
+  "display": "flex",
+  "pos": "static",
+  "bottom": "auto",
+  "left": "auto",
+  "top": "auto",
+  "font": "40px/\"Plus Jakarta Sans\"",
+  "bg": "rgb(249, 241, 243)"
+ },
+ "heading": {
+  "h": 61,
+  "fs": "48px",
+  "lh": "56px",
+  "text": "Why learners \n          \t\t\t\t\tchoose\n          \t\t\t\t\t Arab Aca"
+ },
+ "choose": {
+  "w": 154,
+  "h": 78,
+  "opacity": "1",
+  "display": "inline",
+  "pos": "static",
+  "bottom": "auto",
+  "left": "auto",
+  "top": "auto",
+  "font": "58px/\"Playfair Display\"",
+  "bg": "rgba(0, 0, 0, 0)"
+ },
+ "fonts": {
+  "status": "loaded",
+  "playfair": true,
+  "jakarta": true
+ }
+}
+card pos: {"x":845,"y":2960}
+after hover: {"cardW":296,"callout2Bottom":172,"callout2Opacity":"0","hovered":false}
+screenshot: why-preview.png
+events: none
